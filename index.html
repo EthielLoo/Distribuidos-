@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111827" />
+  <title>To-Do PWA</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>✅ To-Do PWA</h1>
+    <p class="sub">Lista de tareas offline e instalable</p>
+  </header>
+
+  <main class="card">
+    <form id="todoForm" autocomplete="off">
+      <input id="todoInput" type="text" placeholder="Escribe una tarea..." maxlength="120" />
+      <button type="submit">Agregar</button>
+    </form>
+
+    <div class="bar">
+      <span id="count"></span>
+      <button id="clearDone" class="ghost" type="button">Borrar completadas</button>
+    </div>
+
+    <ul id="todoList" class="list"></ul>
+
+    <footer class="foot">
+      <small id="status"></small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
